@@ -1,0 +1,46 @@
+/*DRAW DRAW PARTS*/
+
+body {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+h2 {
+    margin-bottom: -25px;
+    margin-top: 60px;
+}
+
+.wrap {
+    display: flex;
+
+    margin: 40px 100px;
+}
+
+.canvas {
+    cursor: crosshair;
+    margin-right: 50px;
+}
+
+.imag {
+    cursor: pointer;
+}
+
+footer img {
+    height: 80px;
+    margin: 0px 30px;
+    cursor: pointer;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    padding: 10px;
+    width: 30%;
+    background-color: white;
+    border: 2px solid black ;
+}

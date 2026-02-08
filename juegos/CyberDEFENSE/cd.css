@@ -1,0 +1,29 @@
+/*CYBER DEFENSE*/
+
+body {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    background-color: #282937;
+}
+
+p {
+    font-size: 25px;
+}
+
+.wrapper {
+    display: inline-block;
+    background-color: lightblue;
+    width: max-content;
+    height: max-content;
+
+    position: relative;
+}
+
+.enemigo {
+    width: 100%;
+    position: relative;
+}
+
+
